@@ -56,7 +56,7 @@ def post(endpoint_url, filename):
     print json.dumps(response.json(), indent=4)
 
 
-post("http://test-lab.breadnats.co.uk/adapter/certuk_mod/import/admin", './example_stix.xml')
+post("http://host_URL/adapter/certuk_mod/import/admin", './example_stix.xml')
 ```
 
 ### Response ####
