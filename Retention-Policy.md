@@ -1,5 +1,3 @@
-## KB Data Retention Policy ##
-
 ### Overview ###
 The purpose of the KB retention policy is to remove old data from the database that is considered to be of low importance/value. A STIX object's importance depends on: 
 1. the number of other objects that reference it, referred to as __*back-links*__
