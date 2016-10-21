@@ -23,7 +23,7 @@ Accept: application/json
 ````
 The endpoint will reject the request (http 4xx) if it is not a valid POST request with these headers.
 
-The example python client from the [De-Dupe Wiki](https://github.com/certuk/edge-mod/wiki/De-Depulication/) can be used to ingest incident data into the end point (HTTP headers and end point will need changing)
+The example python client from the [De-Dupe Wiki](https://github.com/certuk/edge-mod/wiki/De-Duplication/) can be used to ingest incident data into the end point (HTTP headers and end point will need changing)
 
 
 ### Validation Rules ###
