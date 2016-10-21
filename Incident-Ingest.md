@@ -1,5 +1,3 @@
-## Incident Data Ingest ##
-
 ### Overview ###
 
 Incident Data from RTIR can be ingested on a REST end point. CSV files outputted from RTIR can be POSTed to the end point which will 
