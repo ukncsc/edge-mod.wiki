@@ -1,5 +1,3 @@
-## De-duplication ##
-
 ### Overview ###
 De-duplicating inboxing is available on a REST end point for bulk ingest of STIX objects. STIX packages are POSTed to the end-point which does 2 things on ingest:
 1. Check the database to see if any of the incoming package's observables matching existing observables.  These are then replaced in the package with references to the existing database objects
